@@ -21,6 +21,15 @@ Sufixo de papel na extensão: `*.use-case.ts`, `*.service.ts`, `*.controller.ts`
 - Provider consumido por mais de um tipo de projeto vira pacote em `packages/`, configurado
   só por env. **Caminho incerto: parar e perguntar.**
 
+## 2b. SDKs da casa antes de código à mão — **OBRIGATÓRIO**
+
+Antes de escrever atendimento WhatsApp, robô/fluxo, simulador de conversa, painel de conversas, login/usuários,
+cadastro de clientes, catálogo/cardápio, notificações/modelos de mensagem, agenda/reservas, upload ou log num app,
+consultar `adatechnology-packages/docs/CATALOGO.md` (e o README do pacote) e usar o módulo que existe.
+Falta algo? Melhoria **geral** no SDK (configuração, porta, recurso útil a qualquer app) — nada específico do app
+entra no pacote. Código à mão só para lógica de produto, e a decisão fica escrita no `plan.md` da spec com o motivo.
+Registrada em 2026-11-25: o Reservada refez à mão simulador, fluxos, login e modelos que os SDKs já tinham.
+
 ## 3. Código partilhado
 
 - Do domínio: `src/modules/<Modulo>/shared/`.

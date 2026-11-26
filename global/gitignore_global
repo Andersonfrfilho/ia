@@ -35,3 +35,6 @@ CLAUDE.local.md
 
 # Grafo gerado pelo graphify (refeito com `graphify update .`)
 graphify-out/
+
+# Projetos fechados da Ada (contratos, orçamentos, dados e histórico de clientes): nunca versionar
+projetos-fechados/

@@ -64,6 +64,20 @@ se perde (2026-11-06: testes do PR #201 terminaram às 05:20 e a sessão nunca v
   registrar como pendente e seguir.
 - Ao fim: resumo do que terminou, do que ficou bloqueado e por quê.
 
+# Worktrees e cópias de build — disco
+
+Em 2026-11-26 o `/home` encheu (39 MB livres de 622 GB): 338 worktrees do game-kit, 47 do
+transportada e 198 cópias de preview em `~/.cache/zombiada-preview`, todas criadas por sessões e
+nunca apagadas (~375 GB).
+
+- Worktree criado pela sessão é responsabilidade dela: mesclado o trabalho, `git worktree remove`
+  na mesma sessão. Abandonado sem nada útil: remover também, e dizer no resumo final.
+- Nunca copiar o projeto inteiro (com `node_modules`) para medir, bisectar ou comparar; reaproveitar
+  um worktree existente ou apagar a cópia ao terminar.
+- Rede de segurança: `global/tools/cleanup-worktrees.sh` roda todo dia pelo timer de usuário
+  `cleanup-worktrees.timer` e remove só worktree limpo, já em `origin/main|master|staging`, sem uso
+  e parado há 7 dias. Log em `~/.local/state/cleanup-worktrees/`. Não contar com ele para o resto.
+
 # graphify
 - **graphify** (`~/.claude/skills/graphify/SKILL.md`) - any input to knowledge graph. Trigger: `/graphify`
 When the user types `/graphify`, use the installed graphify skill or instructions before doing anything else.

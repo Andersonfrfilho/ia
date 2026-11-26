@@ -35,3 +35,15 @@ echo "merged $settings"
 # Global gitignore versionado; vale para todos os repositórios desta máquina.
 git config --global core.excludesfile "$SOURCE_DIR/gitignore_global"
 echo "git core.excludesfile -> $SOURCE_DIR/gitignore_global"
+
+# Limpeza diária de worktrees mesclados e builds de preview (systemd de usuário, só Linux).
+if command -v systemctl >/dev/null && systemctl --user show-environment >/dev/null 2>&1; then
+  unit_dir="${XDG_CONFIG_HOME:-$HOME/.config}/systemd/user"
+  mkdir -p "$unit_dir"
+  for unit in cleanup-worktrees.service cleanup-worktrees.timer; do
+    ln -sfn "$SOURCE_DIR/systemd/$unit" "$unit_dir/$unit"
+  done
+  systemctl --user daemon-reload
+  systemctl --user enable --now cleanup-worktrees.timer
+  echo "enabled cleanup-worktrees.timer"
+fi

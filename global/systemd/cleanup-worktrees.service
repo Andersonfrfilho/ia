@@ -1,0 +1,8 @@
+[Unit]
+Description=Remove merged, clean and idle git worktrees and preview builds
+
+[Service]
+Type=oneshot
+Nice=15
+IOSchedulingClass=idle
+ExecStart=%h/.claude/rules/global/tools/cleanup-worktrees.sh --apply

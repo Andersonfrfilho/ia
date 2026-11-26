@@ -20,6 +20,12 @@ repositório e um número de WhatsApp real no seed — e ter de ser desmontado p
    unidades), aplicado por um comando idempotente (`make tenant-import PACK=<dir>`) que chama os use cases do produto
    (nada de `INSERT` bruto). O repositório traz só um pacote **fictício** de demonstração, que é o seed de dev.
 
+6. **Site da empresa é a home (`/`).** Painel em `/painel`, API em `/v1`. Subpasta só por variável do deploy
+   (`SITE_BASE_PATH`), com redirecionamento 301 dos caminhos antigos quando mudar.
+7. **Ambiente fora de produção se anuncia:** faixa fixa no topo do site e do painel ("Ambiente de homologação — dados
+   de teste") e selo 🚧 só no favicon. **Nunca** sobrepor o selo ao logo grande. Em produção: sem faixa, sem selo. A
+   mesma imagem roda nos dois ambientes; quem decide é a variável de ambiente (`APP_ENV`), exposta em runtime.
+
 ## O que nunca entra no repositório
 
 - Nome, cidade, domínio, telefone, fotos, logo ou qualquer dado de empresa contratante — nem em seed, teste, fixture,

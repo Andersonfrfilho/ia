@@ -225,7 +225,7 @@ aponta campo algum, e o campo desconhecido chegando ao usuário com o nome cru.
 
 ### Listagens: barra de filtros e paginação — **OBRIGATÓRIO**
 
-Decidido pelo dono em 2026-11-26. Vale para toda listagem de painel e de site.
+Decidido pelo dono em 2026-11-26. Complementa o §7 (ordenação, seleção múltipla, lote, limpar filtros, zebra), que continua valendo inteiro.
 
 1. **Busca livre sempre primeiro, à esquerda**, a mais larga da barra. Filtra enquanto digita (debounce
    ~250 ms, no servidor) por nome, código e telefone; telefone e documento comparam **só os dígitos**

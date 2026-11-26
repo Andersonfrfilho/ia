@@ -223,6 +223,20 @@ caminho que escala para uma ficha longa sem plumbing campo a campo.
 **Contrato de teste obrigatório:** a lista com dois ou mais campos, o silêncio quando a falha não
 aponta campo algum, e o campo desconhecido chegando ao usuário com o nome cru.
 
+### Listagens: barra de filtros e paginação — **OBRIGATÓRIO**
+
+Decidido pelo dono em 2026-11-26. Vale para toda listagem de painel e de site.
+
+1. **Busca livre sempre primeiro, à esquerda**, a mais larga da barra. Filtra enquanto digita (debounce
+   ~250 ms, no servidor) por nome, código e telefone; telefone e documento comparam **só os dígitos**
+   (ignora máscara, espaço, parênteses, `+55`).
+2. Depois os filtros estruturados (status, período com o seletor de intervalo, canal…), com o
+   componente do design system — nunca `<select>`/`<input type="date">` nativo.
+3. Ações da lista (novo, exportar) à direita; a barra quebra linha em vez de cortar a tela.
+4. **Toda listagem é paginada no servidor**, com um componente único de paginação (página atual,
+   total, itens por página). Busca, filtros e página ficam na URL (query params) e sobrevivem ao reload.
+   Lista sem paginação "porque hoje é pequena" é rejeitada em code review.
+
 ## 12. Aviso de ambiente sem produção
 
 Toda app web declara o ambiente em variável de build (`VITE_APP_ENV` ou equivalente) com três

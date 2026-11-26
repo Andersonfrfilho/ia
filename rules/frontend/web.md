@@ -236,6 +236,10 @@ Decidido pelo dono em 2026-11-26. Complementa o §7 (ordenação, seleção múl
 4. **Toda listagem é paginada no servidor**, com um componente único de paginação (página atual,
    total, itens por página). Busca, filtros e página ficam na URL (query params) e sobrevivem ao reload.
    Lista sem paginação "porque hoje é pequena" é rejeitada em code review.
+5. **Toda listagem exporta para planilha** (CSV e XLSX), com duas opções: **todos os resultados do filtro atual**
+   (gerado no servidor, em streaming, respeitando busca, filtros e ordenação) e **só a página atual**. O total de
+   resultados aparece sempre na barra ("128 resultados"). Exportação é ação sensível: exige permissão de leitura da área,
+   grava trilha de auditoria (ator, filtro, quantidade) e nunca inclui segredo; dado pessoal só o que a tela já mostra.
 
 ## 12. Aviso de ambiente sem produção
 

@@ -22,9 +22,11 @@ repositório e um número de WhatsApp real no seed — e ter de ser desmontado p
 
 6. **Site da empresa é a home (`/`).** Painel em `/painel`, API em `/v1`. Subpasta só por variável do deploy
    (`SITE_BASE_PATH`), com redirecionamento 301 dos caminhos antigos quando mudar.
-7. **Ambiente fora de produção se anuncia só pela faixa:** faixa fixa no topo do site e do painel ("Ambiente de
-   homologação — dados de teste"). Logo e favicon são **sempre os reais** — nunca selo, 🚧 ou versão "de staging" da
-   marca. Em produção: sem faixa. A mesma imagem roda nos dois ambientes; quem decide é `APP_ENV`, exposta em runtime.
+7. **Ambiente fora de produção se anuncia pela faixa e pelo ícone da aba:** faixa fixa no topo do site, do painel e
+   dos e-mails ("🚧 Ambiente de homologação — dados de teste"; e-mail também com "[Teste]" no assunto e no remetente) e
+   **favicon com 🚧 no canto inferior esquerdo** (marca recuada para cima/direita, dentro do ícone). Os logos dentro das
+   páginas seguem os reais. Em produção: nada disso. A mesma imagem roda nos dois ambientes; quem decide é `APP_ENV`,
+   exposta em runtime. (Revisto pelo dono em 2026-11-27: antes o favicon ficava sem 🚧.)
 
 ## O que nunca entra no repositório
 

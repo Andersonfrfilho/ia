@@ -113,6 +113,9 @@ Complementa `frontend/web.md` (§7, §11, §15, §16, Listagens), `code-standart
 - Commit com pathspec explícito quando há outros trabalhando na mesma árvore; HEAD sempre compila.
 - Staging: o que for corrigido sobe (deploy de export limpo do HEAD); produção e gravação de dados em staging só
   com ok.
+- Fora de produção tudo se anuncia: faixa "🚧 Ambiente de homologação — dados de teste" no site, painel e e-mails,
+  favicon com 🚧 no canto inferior esquerdo, e-mail com "[Teste]" no assunto e remetente — tudo por `APP_ENV`, nunca
+  em produção.
 
 ## 10. Como o revisor usa esta lista
 

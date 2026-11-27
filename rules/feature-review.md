@@ -63,6 +63,7 @@ Complementa `frontend/web.md` (§7, §11, §15, §16, Listagens), `code-standart
 - Editor de texto rico com formatação, emoji e imagem quando o conteúdo é publicado.
 - Links públicos curtos e estáveis (id + slug, redirecionando slug antigo).
 - Erro no campo, em pt-BR claro; mensagem genérica onde há risco de enumeração.
+- Mais de uma pessoa = seletor Adultos/Crianças (idade de cada criança) e acompanhantes opcionais em seções expansíveis, uma por pessoa, no mesmo passo — em todo fluxo (site, mesa, orçamento, área do hóspede, painel, robô).
 
 ## 5. Textos e dados de exemplo
 

@@ -79,6 +79,8 @@ Complementa `frontend/web.md` (§7, §11, §15, §16, Listagens), `code-standart
 - Cada canal com sua moldura (e-mail montado com logo/botão/rodapé; WhatsApp em balão com botões e listas; push
   como notificação do sistema; sino como item do painel; site com zoom, expandir, rolagem e destaque do trecho
   em edição).
+- Prévia ao vivo **rola sozinha até a seção que está sendo editada** (todas as seções, inclusive fotos/galeria) e a
+  destaca; nunca volta para o início ao trocar de aba ou salvar.
 - A prévia vem do **SDK**: quebrada lá, corrige-se lá.
 
 ## 7. SDK primeiro e produto genérico

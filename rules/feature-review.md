@@ -20,6 +20,7 @@ Complementa `frontend/web.md` (§7, §11, §15, §16, Listagens), `code-standart
   só com a matriz completa rodada — inclusive comandos globais no meio dos fluxos.
 - Feedback visível em toda ação (salvar, excluir, enviar, erro); nunca falha em silêncio.
 - Nenhuma tela em branco: menu leva a página que existe; aba aberta antes de um build novo recarrega sozinha.
+- Link para o próprio site (botão de aviso, nota, e-mail) navega **sem recarregar a página**; ao mudar caminho/base do site, atualizar também os links gravados em dados (aviso, notas, pacote da empresa), não só o código.
 
 ## 2. Visual
 

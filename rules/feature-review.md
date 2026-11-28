@@ -20,6 +20,7 @@ Complementa `frontend/web.md` (§7, §11, §15, §16, Listagens), `code-standart
   só com a matriz completa rodada — inclusive comandos globais no meio dos fluxos.
 - Feedback visível em toda ação (salvar, excluir, enviar, erro); nunca falha em silêncio.
 - Nenhuma tela em branco: menu leva a página que existe; aba aberta antes de um build novo recarrega sozinha.
+- **Primeiro quadro já é da empresa:** nome, logo, título da aba e cores certos desde o primeiro paint (dados injetados no HTML pelo servidor); nunca a marca do produto nem cores padrão como estado de carregamento. Medir com log de quadros (Playwright), não só olhar.
 - Link para o próprio site (botão de aviso, nota, e-mail) navega **sem recarregar a página**; ao mudar caminho/base do site, atualizar também os links gravados em dados (aviso, notas, pacote da empresa), não só o código.
 
 ## 2. Visual

@@ -137,3 +137,24 @@ redeclara**; literal só permanece se for temporário e de um único teste.
 
 Todo arquivo-fonte abre com cabeçalho de copyright: autor, ano, licença e identificação da
 **Ada Technology** (padrão visual em `ada-branding.md`).
+
+## 18. Fluxos críticos: fila persistente, status e reprocesso — **OBRIGATÓRIO**
+
+Decidido pelo dono em 2026-11-28, depois de achar e-mails do Reservada numa fila em memória (reinício = envio perdido).
+
+Fluxo crítico = efeito externo ou de negócio que não pode se perder em silêncio: envio de e-mail/WhatsApp/push,
+webhook recebido, cobrança e pagamento, emissão fiscal, integração com terceiro, importação, geração de documento.
+
+1. **Fila persistente**, nunca em memória: tabela no Postgres (`FOR UPDATE SKIP LOCKED` + lease) ou broker (BullMQ/Redis).
+   Reinício, deploy ou queda no meio não perde o job.
+2. **Idempotente**: chave de idempotência por job; job repetido não duplica o efeito.
+3. **Retry com backoff** e limite de tentativas, reagindo à classificação do erro (temporário reenfileira; permanente para;
+   destino inválido suprime).
+4. **Status visível** para a equipe na tela da área: pendente, enviando, aguardando nova tentativa (N de M, próxima às HH:MM),
+   concluído, falhou com o motivo em linguagem clara. Nada falha calado.
+5. **Reprocesso manual**: botão "Reenviar/Reprocessar" por item e em massa (com resumo do que falhou e por quê), auditado
+   (ator, alvo, quando), respeitando a idempotência.
+6. **Recuperação automática**: rotina que retoma job travado (lease vencido), agendado e expirado; trava consultiva para só
+   uma instância rodar. Falhas esgotadas geram alerta (sino/e-mail da equipe), não só log.
+7. **Sem PII no payload** do job: só referências (ids); o dado é lido no momento do processamento.
+8. Peça genérica (fila, adaptador, tela de status) vai para o SDK da casa; o app só configura.

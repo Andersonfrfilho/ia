@@ -158,3 +158,10 @@ webhook recebido, cobrança e pagamento, emissão fiscal, integração com terce
    uma instância rodar. Falhas esgotadas geram alerta (sino/e-mail da equipe), não só log.
 7. **Sem PII no payload** do job: só referências (ids); o dado é lido no momento do processamento.
 8. Peça genérica (fila, adaptador, tela de status) vai para o SDK da casa; o app só configura.
+
+## 19. Arquivos só em bucket — **OBRIGATÓRIO**
+
+Decidido pelo dono em 2026-11-30. Qualquer arquivo que o produto recebe, gera ou envia (foto, documento, contrato, áudio, anexo
+de conversa, PDF, backup) fica num **bucket privado por ambiente**, entregue por link assinado de vida curta. Nunca no banco
+(`bytea`/base64) nem no disco do serviço. O banco guarda só a referência. Regras de acesso em `security.md` §7.
+

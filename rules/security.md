@@ -100,8 +100,12 @@ e `A03 Software Supply Chain Failures` passou a cobrir build e distribuição, n
 - Job com efeito externo é idempotente (chave de idempotência) e tem `attempts` + backoff exponencial.
 - Redis com senha e sem exposição pública; DLQ/falhas com alerta, não só acumulando.
 
-## 7. Storage S3-compatível
+## 7. Storage S3-compatível — **OBRIGATÓRIO**
 
+- **Todo arquivo mora num bucket privado do ambiente**: foto, logo, figurinha, áudio, documento, contrato, anexo de conversa,
+  PDF gerado, backup. **Proibido** guardar o conteúdo do arquivo no banco (`bytea`, base64 em coluna) ou no disco do serviço.
+  O banco guarda só a referência (chave do objeto, tipo, tamanho, hash). Decidido pelo dono em 2026-11-30.
+- Um bucket por ambiente (staging e produção nunca compartilham); no Railway, credenciais por referência (`railway-projects.md`).
 - Bucket privado por padrão; entrega por presigned URL de vida curta.
 - URL pública só para asset comprovadamente não sensível (logo, ícone).
 - Nunca colocar dado pessoal no **nome** da chave do objeto.

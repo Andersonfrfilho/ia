@@ -39,6 +39,23 @@ mão, e as URLs assinadas passaram a responder 403 `SignatureDoesNotMatch` nos d
 
 Nunca imprimir credencial para comparar: comparar por hash.
 
+## Estrutura e monitoramento obrigatórios — **OBRIGATÓRIO**
+
+Decidido pelo dono em 2026-11-30, depois de um produto ir para produção como um serviço só, com arquivos no banco e sem
+monitoramento. Vale para **todo ambiente** (staging e produção), desde o primeiro deploy.
+
+1. **Um serviço por papel**: `api` (só HTTP), `worker` (filas e rotinas de minuto), `cron` (rotinas diárias, serviço cron do
+   Railway), `frontend-<nome>` para cada front. Mesma imagem quando fizer sentido; papel escolhido por variável.
+2. **Arquivos só em bucket privado do ambiente** (`security.md` §7, `code-standart.md` §19).
+3. **Health check e reinício automático** em cada serviço (`healthcheckPath` + restart policy `ON_FAILURE`).
+4. **Monitor com alerta** em cada endereço público (site, painel, api), avisando a equipe por e-mail quando cair.
+5. **Sentry** na api, no worker e nos fronts (erro desconhecido vai para o Sentry, `code-standart.md` §7).
+6. **Logs estruturados sem dado pessoal** (`security.md` §1).
+7. **Backup diário cifrado do banco no bucket**, chave fora dele, e **teste de restauração mensal** registrado (`security.md` §5).
+8. **Proxy do Cloudflare** (WAF/DDoS) nos domínios públicos, com o IP do visitante lido de `cf-connecting-ip` só quando o
+   salto anterior é do Cloudflare.
+9. **CI** com instalação travada pelo lockfile, auditoria de dependências, trava de termos do cliente, typecheck e testes.
+
 ## Fora do Railway
 
 Projeto hospedado em outro lugar (Vercel, AWS, VPS) não entra no painel. **Parar e perguntar** antes de

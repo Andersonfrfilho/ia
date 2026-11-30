@@ -52,9 +52,7 @@ monitoramento. Vale para **todo ambiente** (staging e produção), desde o prime
 5. **Sentry** na api, no worker e nos fronts (erro desconhecido vai para o Sentry, `code-standart.md` §7).
 6. **Logs estruturados sem dado pessoal** (`security.md` §1).
 7. **Backup diário cifrado do banco no bucket**, chave fora dele, e **teste de restauração mensal** registrado (`security.md` §5).
-8. **Proxy do Cloudflare** (WAF/DDoS) nos domínios públicos, com o IP do visitante lido de `cf-connecting-ip` só quando o
-   salto anterior é do Cloudflare.
-9. **CI** com instalação travada pelo lockfile, auditoria de dependências, trava de termos do cliente, typecheck e testes.
+8. **CI** com instalação travada pelo lockfile, auditoria de dependências, trava de termos do cliente, typecheck e testes.
 
 ## Fora do Railway
 

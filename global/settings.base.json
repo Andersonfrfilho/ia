@@ -8,7 +8,9 @@
     "QDRANT_PORT": "16333",
     "OLLAMA_MODE": "external",
     "OLLAMA_URL": "http://localhost:11434",
-    "EMBEDDING_PROVIDER": "ollama"
+    "EMBEDDING_PROVIDER": "ollama",
+    "VITEST_MAX_FORKS": "3",
+    "VITEST_MAX_THREADS": "3"
   },
   "permissions": {
     "deny": [

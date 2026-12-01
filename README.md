@@ -27,6 +27,9 @@ O baseline de segurança transversal (LGPD, OWASP Top 10:2025, ASVS 5.0, supply
 chain) fica em [`rules/security.md`](rules/security.md) e é bloqueante em code
 review.
 
+As regras de todo jogo (uma montagem por objeto em todas as salas, toda ação com
+animação) ficam em [`rules/games.md`](rules/games.md).
+
 Capacidades reutilizáveis entre produtos (WhatsApp, fiscal, etc.) seguem o
 padrão de módulos plugáveis em
 [`rules/packages/pluggable-module.md`](rules/packages/pluggable-module.md).

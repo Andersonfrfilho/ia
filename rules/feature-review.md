@@ -123,5 +123,12 @@ Complementa `frontend/web.md` (§7, §11, §15, §16, Listagens), `code-standart
 ## 10. Como o revisor usa esta lista
 
 1. Ler a feat contra as seções que se aplicam; anotar cada item reprovado com print/medida.
-2. Corrigir antes de anunciar — o dono não é o revisor.
-3. Ponto novo que o dono apontar e não estiver aqui → **acrescentar nesta lista na mesma sessão**.
+2. **Toda tela passa por um agente revisor de telas e usabilidade, separado de quem escreveu**, antes de ser anunciada
+   (pedido do dono em 2026-12-02, depois de um editor de faixas sair com campos encostados e texto quebrando no campo).
+   Ele abre a tela no navegador em **1366, 1150, 768 e 375** e **mede por JS**, não olha: nenhum par de elementos
+   interativos se sobrepõe ou se encosta (retângulos com folga ≥ 4 px), nenhum texto quebra dentro de campo ou de
+   sufixo, `scrollWidth ≤ clientWidth` em campos e na página, alvos de toque ≥ 44 px no celular, estado desabilitado
+   visível (contraste ≥ 3:1), celular com um item por cartão e campos empilhados. Tabela de medidas e prints vão
+   para a evidência; item reprovado volta para correção.
+3. Corrigir antes de anunciar — o dono não é o revisor.
+4. Ponto novo que o dono apontar e não estiver aqui → **acrescentar nesta lista na mesma sessão**.

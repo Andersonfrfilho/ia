@@ -64,6 +64,16 @@ se perde (2026-11-06: testes do PR #201 terminaram às 05:20 e a sessão nunca v
   registrar como pendente e seguir.
 - Ao fim: resumo do que terminou, do que ficou bloqueado e por quê.
 
+# Máquina ocupada: subir e deixar o CI testar
+
+Em 2026-12-03 dois PRs do game-kit ficaram horas parados com a correção pronta: o pre-push local estourava
+tempo com a máquina em carga 25–45 (várias sessões) e esperava o lock de CPU de outro push.
+
+- Branch de PR com a máquina carregada (pre-push estourando tempo, esperando lock, carga alta): `git push --no-verify`
+  e deixar o CI do GitHub testar. Depois acompanhar o CI e corrigir o que falhar.
+- Só branch de PR (o CI roda em `pull_request`); nunca push direto na `main`/`staging`.
+- Merge continua só com CI verde sobre a base atual. Brief de agente que faz push cita esta regra.
+
 # Worktrees e cópias de build — disco
 
 Em 2026-11-26 o `/home` encheu (39 MB livres de 622 GB): 338 worktrees do game-kit, 47 do

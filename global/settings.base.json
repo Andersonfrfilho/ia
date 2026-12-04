@@ -1,6 +1,6 @@
 {
   "theme": "dark",
-  "model": "opus",
+  "model": "sonnet",
   "effortLevel": "low",
   "env": {
     "QDRANT_MODE": "external",

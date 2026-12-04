@@ -1,3 +1,11 @@
+---
+paths:
+  - "**/*mail*"
+  - "**/*email*/**"
+  - "**/notification*/**"
+  - "**/notifications/**"
+---
+
 # ✉️ E-mail em HTML vem do modelo do módulo de notificação
 
 Regra global para todo produto que usa `@adatechnology/notification-*` (TransportAdA e os demais).

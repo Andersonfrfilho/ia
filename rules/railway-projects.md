@@ -1,3 +1,12 @@
+---
+paths:
+  - "**/railway.json"
+  - "**/railway.toml"
+  - "**/Dockerfile*"
+  - "**/.github/workflows/**"
+  - "**/*deploy*"
+---
+
 # 🚆 Projeto novo no Railway aparece no painel da Ada
 
 Regra global. Todo projeto implantado precisa aparecer em **Infra → Custos** (e **Infra → Ambientes**) no

@@ -1,3 +1,10 @@
+---
+paths:
+  - "**/contratos/**"
+  - "**/contrato*"
+  - "**/aditivo*"
+---
+
 # Contratos e aditivos com clientes
 
 Regra do Anderson (2026-12-01). Todo contrato de prestação de serviços e todo aditivo com cliente da Ada Technology

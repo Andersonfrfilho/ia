@@ -1,3 +1,10 @@
+---
+paths:
+  - "**/AMBIENTE.md"
+  - "**/global/install.sh"
+  - "**/global/setup-arch.sh"
+---
+
 # Ambiente de trabalho com o Claude — guia de início
 
 Guia para subir o ambiente e começar a usar o Claude Code nesta máquina. Levantado em 2026-10-12;
@@ -106,7 +113,7 @@ Em `~/.claude/`:
 - hook `rtk hook claude` (em `settings.linux.json`): reescreve comandos de shell para `rtk` (transparente).
 - `commands/fiscal-provider.md` e a skill `fiscal-provider`.
 
-Modelo padrão: `opus`, esforço `low`.
+Modelo padrão: `sonnet`, esforço `low` (desde 2026-12-04; `opus` só para arquitetura, por `/model` ou subagente).
 
 ## 5. Plugins, MCPs e skills
 

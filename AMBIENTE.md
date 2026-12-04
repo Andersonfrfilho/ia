@@ -69,7 +69,7 @@ Binário em `~/.local/bin/graphify`; skill em `~/.claude/skills/graphify`.
 
 Proxy de CLI que filtra a saída de comandos de shell. Versão 0.33.1 em `~/.local/bin/rtk`.
 
-- O hook `~/.claude/hooks/rtk-rewrite.sh` reescreve os comandos sozinho: `git status` vira `rtk git status`, sem custo extra.
+- O hook `rtk hook claude` (no `PreToolUse` do Bash, desde o rtk 1.2) reescreve os comandos sozinho: `git status` vira `rtk git status`, sem custo extra.
 - Meta-comandos que se usam direto: `rtk gain` (economia acumulada), `rtk gain --history`, `rtk discover`
   (comandos que escaparam do filtro) e `rtk proxy <cmd>` (comando cru, para depurar).
 - Medido em 2026-10-12: 202.946 comandos, 148 milhões de tokens economizados (29,7%).
@@ -103,7 +103,7 @@ Em `~/.claude/`:
 - `rules/rules/`: arquitetura (`code-standart.md`), `security.md`, `model-economy.md`, `omc-sessions.md`,
   `railway-projects.md`, `whatsapp-cloud-api.md`, `conversation-flow.md`, `email-templates.md`, e pastas `backend/`, `frontend/`,
   `infrastructure/`, `packages/`.
-- `hooks/rtk-rewrite.sh`: reescreve comandos de shell para `rtk` (transparente).
+- hook `rtk hook claude` (em `settings.linux.json`): reescreve comandos de shell para `rtk` (transparente).
 - `commands/fiscal-provider.md` e a skill `fiscal-provider`.
 
 Modelo padrão: `opus`, esforço `low`.

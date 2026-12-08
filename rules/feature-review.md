@@ -1,3 +1,20 @@
+---
+paths:
+  - "**/*.ts"
+  - "**/*.tsx"
+  - "**/*.js"
+  - "**/*.jsx"
+  - "**/*.mjs"
+  - "**/*.sql"
+  - "**/package.json"
+  - "**/Dockerfile*"
+  - "**/docker-compose*.yml"
+  - "**/.github/workflows/**"
+  - "**/railway.json"
+  - "**/*.css"
+  - "**/*.html"
+---
+
 # 🔎 Revisor de feats: o que o dono não deve precisar repetir
 
 Regra global. Toda feat (tela, fluxo, e-mail, robô, API) passa por esta lista **antes** de ser anunciada como

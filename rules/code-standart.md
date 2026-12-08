@@ -1,3 +1,18 @@
+---
+paths:
+  - "**/*.ts"
+  - "**/*.tsx"
+  - "**/*.js"
+  - "**/*.jsx"
+  - "**/*.mjs"
+  - "**/*.sql"
+  - "**/package.json"
+  - "**/Dockerfile*"
+  - "**/docker-compose*.yml"
+  - "**/.github/workflows/**"
+  - "**/railway.json"
+---
+
 # 📐 Arquitetura e Padrões de Código — Núcleo (V7)
 
 Regras normativas do ecossistema. Bloqueantes em code review.

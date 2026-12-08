@@ -1,3 +1,12 @@
+---
+paths:
+  - "**/specs/**"
+  - "**/tasks.md"
+  - "**/plan.md"
+  - "**/spec.md"
+  - "**/evidence.md"
+---
+
 # 🤖 Protocolo de Seleção de Modelos (Custo-Eficiência)
 
 Regra global para toda documentação de execução (specs, `tasks.md`, roadmaps)

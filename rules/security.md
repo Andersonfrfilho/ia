@@ -1,3 +1,18 @@
+---
+paths:
+  - "**/*.ts"
+  - "**/*.tsx"
+  - "**/*.js"
+  - "**/*.jsx"
+  - "**/*.mjs"
+  - "**/*.sql"
+  - "**/package.json"
+  - "**/Dockerfile*"
+  - "**/docker-compose*.yml"
+  - "**/.github/workflows/**"
+  - "**/railway.json"
+---
+
 # 🛡️ Regras de Segurança por Stack
 
 Baseline normativo deste ecossistema. Toda I.A. ou pessoa desenvolvendo deve tratar estas

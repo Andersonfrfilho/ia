@@ -1,3 +1,11 @@
+---
+paths:
+  - "**/*.ts"
+  - "**/*.js"
+  - "**/*.mjs"
+  - "**/package.json"
+---
+
 # Node.js Standards
 
 ## Module System

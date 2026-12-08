@@ -1,12 +1,13 @@
 @RTK.md
 
-# Standards
+# Regras sob demanda
 
-@standards/code-standards.md
-@standards/typescript.md
-@standards/react.md
-@standards/nodejs.md
-@standards/apis.md
+Standards (`standards/*.md`) e as regras de código (`rules/security`, `code-standart`, `feature-review`,
+`generic-products`) carregam sozinhas por `paths:` quando a sessão lê ou edita código. Fora disso, ler na hora:
+
+- Escrever ou revisar spec/`tasks.md`, ou delegar fase a subagente → `~/.claude/rules/rules/model-economy.md`.
+- Modo OMC ativo, stop hook bloqueando ou `[AUTOPILOT ...]` sem autopilot → `~/.claude/rules/rules/omc-sessions.md`.
+- Brief de subagente que vai escrever código → mandar ler `security.md`, `code-standart.md` e `feature-review.md`.
 # Leitura de arquivos — economia de contexto
 
 Metade do contexto gasto com `Read` é releitura do mesmo arquivo na mesma sessão.

@@ -1,3 +1,8 @@
+---
+paths:
+  - "**/.omc/**"
+---
+
 # 🧹 Sessões OMC: fechar o que não é mais necessário
 
 Regra global. Um modo OMC (autopilot, ralph, ultragoal, ralplan, team) deixado ativo sem trabalho por

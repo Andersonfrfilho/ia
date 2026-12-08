@@ -1,3 +1,10 @@
+---
+paths:
+  - "**/*.ts"
+  - "**/*.tsx"
+  - "**/tsconfig*.json"
+---
+
 # TypeScript Standards
 
 ## Types

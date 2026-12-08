@@ -1,3 +1,12 @@
+---
+paths:
+  - "**/*.controller.ts"
+  - "**/*.route*.ts"
+  - "**/routes/**"
+  - "**/apps/api-*/**"
+  - "**/openapi*"
+---
+
 # API Standards
 
 ## REST Design

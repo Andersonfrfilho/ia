@@ -1,3 +1,18 @@
+---
+paths:
+  - "**/*.ts"
+  - "**/*.tsx"
+  - "**/*.js"
+  - "**/*.jsx"
+  - "**/*.mjs"
+  - "**/*.sql"
+  - "**/package.json"
+  - "**/Dockerfile*"
+  - "**/docker-compose*.yml"
+  - "**/.github/workflows/**"
+  - "**/railway.json"
+---
+
 # 🏭 Produto genérico: a empresa contratante é dado, nunca código
 
 Regra global para todo produto novo da Ada (e para os existentes, quando forem tocados). Decidida pelo dono em
